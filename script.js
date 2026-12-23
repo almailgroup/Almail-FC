@@ -104,6 +104,33 @@ document.querySelectorAll('.season-tab').forEach(tab => {
 
 // ── Match Detail Modal ────────────────────────────────────
 const matchData = {
+    'dumankaya-2026': {
+        compLabel: 'DUMANKAYA CUP — FINAL', compName: 'Dumankaya Cup', round: 'Final',
+        homeTeam: 'ALMAIL SC', homeImg: 'AlmailScLogo-256.png', homeCrest: 'A',
+        awayTeam: 'PALESTINE GUARDS', awayImg: 'Guards-256.png', awayCrest: 'PG',
+        score: '9 – 7', status: 'FT', winner: 'Almail SC WIN',
+        date: 'Sunday, 15 August 2026', kickoff: '7:00 PM',
+        venue: 'Dumankaya Street Stadium',
+        goals: [
+            { time: "1'",    side: 'home', scorer: 'Tayem',  score: '1 — 0' },
+            { time: "2'",    side: 'away', scorer: 'M. Abulhasan', score: '1 — 1' },
+            { time: "5'",    side: 'away', scorer: 'M. D. Cila', score: '1 — 2' },
+            { time: "8'",    side: 'away', scorer: 'M. Abulhasan', score: '1 — 2' },
+            { time: "14'",   side: 'away', scorer: 'M. D. Cila', score: '1 — 3' },
+            { time: "16'",   side: 'away', scorer: 'A. Bayazi', score: '2 — 3' },
+            { time: "17'",   side: 'home', scorer: 'Tayem',  score: '2 — 4' },
+            { time: "20'",   side: 'home', scorer: 'Tayem',  score: '2 — 5' },
+            { time: "26'",   side: 'home', scorer: 'Tayem',  score: '2 — 6' },
+            { time: "27'",   side: 'away', scorer: 'M. D. Cila', score: '3 — 6' },
+            { time: "28'",   side: 'away', scorer: 'M. D. Cila', score: '4 — 6' },
+            { time: "29'",   side: 'away', scorer: 'M. D. Cila', score: '5 — 6' },
+            { time: "32'",   side: 'away', scorer: 'M. D. Cila', score: '7 — 6' },
+            { time: "34'",   side: 'home', scorer: 'Tayem',  score: '7 — 7' },
+            { time: "21'",   side: 'home', scorer: 'Jasem',  score: '7 — 8' },
+            { time: "20'",   side: 'home', scorer: 'Jasem',  score: '7 — 9' }
+        ],
+        lineup: ['tayem', 'jasem']
+    },
     'dumankaya': {
         compLabel: 'DUMANKAYA CUP — FINAL', compName: 'Dumankaya Cup', round: 'Final',
         homeTeam: 'ALMAIL SC', homeImg: 'AlmailScLogo-256.png', homeCrest: 'A',

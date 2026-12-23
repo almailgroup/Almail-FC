@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="styles.css">
 
     <!-- ── SEO ─────────────────────────────────────────────── -->
-    <meta name="description" content="Official website of Almail Sports Club — four-time Dumankaya Cup champions (2022, 2023, 2024, 2025). Match results, squad, club history and contact information.">
+    <meta name="description" content="Official website of Almail Sports Club — five-time Dumankaya Cup champions (2022, 2023, 2024, 2025, 2026). Match results, squad, club history and contact information.">
     <link rel="canonical" href="https://almailsc.com/">
     <meta name="theme-color" content="#000000">
     <meta name="robots" content="index, follow">
@@ -21,7 +21,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Almail Sports Club">
     <meta property="og:title" content="Almail Sports Club — Official Website">
-    <meta property="og:description" content="Four-time Dumankaya Cup champions (2022, 2023, 2024, 2025). Match results, squad, club history and contact information.">
+    <meta property="og:description" content="Five-time Dumankaya Cup champions (2022, 2023, 2024, 2025, 2026). Match results, squad, club history and contact information.">
     <meta property="og:url" content="https://almailsc.com/">
     <meta property="og:image" content="https://almailsc.com/og-card.png">
     <meta property="og:image:width" content="1200">
@@ -31,7 +31,7 @@
     <meta property="og:locale:alternate" content="ar_AR">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Almail Sports Club — Official Website">
-    <meta name="twitter:description" content="Four-time Dumankaya Cup champions (2022, 2023, 2024, 2025). Match results, squad, club history and contact information.">
+    <meta name="twitter:description" content="Five-time Dumankaya Cup champions (2022, 2023, 2024, 2025, 2026). Match results, squad, club history and contact information.">
     <meta name="twitter:image" content="https://almailsc.com/og-card.png">
 
     <!-- ── FONT AWESOME (non-blocking) ─────────────────────── -->
@@ -49,7 +49,7 @@
       "url": "https://almailsc.com/",
       "logo": "https://almailsc.com/AlmailScLogo-256.png",
       "image": "https://almailsc.com/og-card.png",
-      "description": "Almail Sports Club is an amateur football club founded in 2021 and a four-time Dumankaya Cup champion.",
+      "description": "Almail Sports Club is an amateur football club founded in 2021 and a five-time Dumankaya Cup champion.",
       "sport": "Association Football",
       "foundingDate": "2021",
       "email": "almailclub@gmail.com",
@@ -58,7 +58,8 @@
         "Dumankaya Cup 2022",
         "Dumankaya Cup 2023",
         "Dumankaya Cup 2024",
-        "Dumankaya Cup 2025"
+        "Dumankaya Cup 2025",
+        "Dumankaya Cup 2026"
       ]
     }
     </script>
@@ -131,7 +132,7 @@
     <section id="honours" class="honours-section">
         <div class="section-container">
             <h2 class="section-title" data-i18n="honours-title">HONOURS</h2>
-            <p class="honours-lead" data-i18n="honours-lead">Four consecutive Dumankaya Cup titles since the club's competitive debut.</p>
+            <p class="honours-lead" data-i18n="honours-lead">Five consecutive Dumankaya Cup titles since the club's competitive debut.</p>
             <div class="honours-grid">
                 <div class="honour-card">
                     <div class="honour-icon"><i class="fas fa-trophy" aria-hidden="true"></i></div>
@@ -151,6 +152,11 @@
                 <div class="honour-card">
                     <div class="honour-icon"><i class="fas fa-trophy" aria-hidden="true"></i></div>
                     <span class="honour-year">2025</span>
+                    <span class="honour-comp" data-i18n="honour-dumankaya">Dumankaya Cup</span>
+                </div>
+                <div class="honour-card">
+                    <div class="honour-icon"><i class="fas fa-trophy" aria-hidden="true"></i></div>
+                    <span class="honour-year">2026</span>
                     <span class="honour-comp" data-i18n="honour-dumankaya">Dumankaya Cup</span>
                 </div>
             </div>
@@ -185,23 +191,51 @@
 
             <!-- Season Selector -->
             <div class="season-tabs" role="tablist" aria-label="Season">
-                <button class="season-tab" data-season="2026" data-i18n="season-2026" role="tab" aria-selected="false" aria-controls="season-2026">2026</button>
-                <button class="season-tab active" data-season="2025" data-i18n="season-2025" role="tab" aria-selected="true" aria-controls="season-2025">2025</button>
+                <button class="season-tab active" data-season="2026" data-i18n="season-2026" role="tab" aria-selected="true" aria-controls="season-2026">2026</button>
+                <button class="season-tab" data-season="2025" data-i18n="season-2025" role="tab" aria-selected="false" aria-controls="season-2025">2025</button>
                 <button class="season-tab" data-season="2024" data-i18n="season-2024" role="tab" aria-selected="false" aria-controls="season-2024">2024</button>
                 <button class="season-tab" data-season="2023" data-i18n="season-2023" role="tab" aria-selected="false" aria-controls="season-2023">2023</button>
                 <button class="season-tab" data-season="2022" data-i18n="season-2022" role="tab" aria-selected="false" aria-controls="season-2022">2022</button>
             </div>
 
             <!-- 2026 Season -->
-            <div class="season-panel" id="season-2026" role="tabpanel" aria-label="season-2026 season">
-                <div class="coming-soon-matches">
-                    <i class="fas fa-calendar-alt"></i>
-                    <h3><span data-i18n="season-records">Match records for the</span> 2026 <span data-i18n="season-coming">season are coming soon.</span></h3>
+            <div class="season-panel active" id="season-2026" role="tabpanel" aria-label="season-2026 season">
+                <div class="match-app-card" onclick="openMatchDetail('dumankaya-2026')">
+                    <div class="match-app-header">
+                        <span class="match-competition-badge" data-i18n="competition-dumankaya">DUMANKAYA CUP</span>
+                        <span class="match-type-badge" data-i18n="match-final">FINAL</span>
+                    </div>
+                    <div class="match-app-body">
+                        <div class="match-app-team home-team">
+                            <div class="match-team-crest">
+                                <img src="AlmailScLogo-256.png" width="256" height="256" loading="lazy" decoding="async" alt="ASC" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <span class="crest-placeholder">A</span>
+                            </div>
+                            <span class="match-team-name" data-i18n="team-almail">ALMAIL SC</span>
+                        </div>
+                        <div class="match-app-score-block">
+                            <div class="match-app-score"><bdi>9</bdi> <span class="score-sep">–</span> <bdi>7</bdi></div>
+                            <div class="match-app-status ft" data-i18n="ft">FT</div>
+                        </div>
+                        <div class="match-app-team away-team">
+                            <div class="match-team-crest alt-crest">
+                                <img src="Guards-256.png" width="256" height="193" loading="lazy" decoding="async" alt="Palestine Guards" onload="this.nextElementSibling.style.display='none';" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <span class="crest-placeholder">PG</span>
+                            </div>
+                            <span class="match-team-name">PALESTINE GUARDS</span>
+                        </div>
+                    </div>
+                    <div class="match-app-footer">
+                        <span><i class="fas fa-calendar"></i> Sun 15 Aug 2026</span>
+                        <span><i class="fas fa-clock"></i> <bdi>7:00 PM</bdi></span>
+                        <span><i class="fas fa-map-marker-alt"></i> Dumankaya Street Stadium</span>
+                        <span class="match-details-link" data-i18n="match-details">MATCH DETAILS <i class="fas fa-chevron-right"></i></span>
+                    </div>
                 </div>
             </div>
 
             <!-- 2025 Season -->
-            <div class="season-panel active" id="season-2025" role="tabpanel" aria-label="season-2025 season">
+            <div class="season-panel" id="season-2025" role="tabpanel" aria-label="season-2025 season">
                 <div class="match-app-card" onclick="openMatchDetail('dumankaya')">
                     <div class="match-app-header">
                         <span class="match-competition-badge" data-i18n="competition-dumankaya">DUMANKAYA CUP</span>

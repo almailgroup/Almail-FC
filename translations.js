@@ -30,7 +30,7 @@ const translations = {
         // Honours
         'nav-honours': 'HONOURS',
         'honours-title': 'HONOURS',
-        'honours-lead': "Four consecutive Dumankaya Cup titles since the club's competitive debut.",
+        'honours-lead': "Five consecutive Dumankaya Cup titles since the club's competitive debut.",
         'honour-dumankaya': 'Dumankaya Cup',
         'honours-note': 'Almail SC is the most successful club in the history of the competition.',
 
@@ -118,7 +118,7 @@ const translations = {
         'stadium-desc': 'Bizarri\'s Stadium, proudly sponsored by Bizarri, is the home ground of Almail Sports Club with world-class facilities.',
         'learn-more': 'LEARN MORE',
         'history': 'HISTORY',
-        'history-desc': 'Discover the full story of Almail Sports Club — from its founding in 2021 to four consecutive Dumankaya Cup titles.',
+        'history-desc': 'Discover the full story of Almail Sports Club — from its founding in 2021 to five consecutive Dumankaya Cup titles.',
         'coming-soon': 'COMING SOON',
         'player-form': 'PLAYER FORM',
         'player-form-desc': 'Interested in joining Almail SC? Get in touch with the club directly. Please provide: name, position, date of birth, country, height, and a photo.',
@@ -171,7 +171,7 @@ const translations = {
         // Honours
         'nav-honours': 'الألقاب',
         'honours-title': 'الألقاب',
-        'honours-lead': 'أربعة ألقاب متتالية في كأس دومانكايا منذ أول ظهور تنافسي للنادي.',
+        'honours-lead': 'خمسة ألقاب متتالية في كأس دومانكايا منذ أول ظهور تنافسي للنادي.',
         'honour-dumankaya': 'كأس دومانكايا',
         'honours-note': 'نادي الميل الرياضي هو النادي الأكثر نجاحاً في تاريخ البطولة.',
 
@@ -259,7 +259,7 @@ const translations = {
         'stadium-desc': 'ملعب بيزاري، برعاية شركة بيزاري، هو ملعب نادي الميل الرياضي مع مرافق عالمية.',
         'learn-more': 'اقرأ المزيد',
         'history': 'التاريخ',
-        'history-desc': 'اكتشف القصة الكاملة لنادي الميل الرياضي — من تأسيسه عام 2021 إلى أربعة ألقاب متتالية في كأس دومانكايا.',
+        'history-desc': 'اكتشف القصة الكاملة لنادي الميل الرياضي — من تأسيسه عام 2021 إلى خمسة ألقاب متتالية في كأس دومانكايا.',
         'coming-soon': 'قريباً',
         'player-form': 'نموذج اللاعب',
         'player-form-desc': 'هل أنت مهتم بالانضمام إلى نادي الميل؟ تواصل مع النادي مباشرة. يرجى تقديم: الاسم والمركز وتاريخ الميلاد والدولة والطول والصورة.',
