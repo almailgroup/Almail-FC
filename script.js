@@ -119,7 +119,7 @@ const matchData = {
             { time: "14'",   side: 'away', scorer: 'M. D. Cila', score: '3 — 2' },
             { time: "16'",   side: 'away', scorer: 'A. Bayazi', score: '3 — 3' },
             { time: "17'",   side: 'home', scorer: 'Tayem',  score: '4 — 3' },
-            { time: "18'",   side: 'home', scorer: 'Adnan Bayazi', note: 'OG', score: '5 — 3' },
+            { time: "18'",   side: 'home', scorer: 'Adnan Bayazi', isOwnGoal: true, score: '5 — 3' },
             { time: "20'",   side: 'home', scorer: 'Jasem',  score: '6 — 3' },
             { time: "21'",   side: 'home', scorer: 'Jasem',  score: '7 — 3' },
             { time: "26'",   side: 'home', scorer: 'Tayem',  score: '8 — 3' },
